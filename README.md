@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RT - EDA
 
 This project is a part of the MongoDB project collection. It appears to be a web-based application with support for image and video models, likely for data analysis or media management.
@@ -45,3 +46,6 @@ This project is a part of the MongoDB project collection. It appears to be a web
 
 ## License
 This project is for educational purposes. Add a license if you intend to share or distribute it. 
+=======
+# mongodb-project
+>>>>>>> e48b7abd2870b6eeb4ce855735fd1e6c98b4f29c
