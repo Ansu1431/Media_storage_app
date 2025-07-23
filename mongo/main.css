@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; max-width: 600px; margin: 40px auto; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px #ccc; }
+h2, h3 { text-align: center; }
+.nav-btns { display: flex; justify-content: center; margin-bottom: 20px; }
+.nav-btns button { margin: 0 10px; padding: 10px 20px; border-radius: 5px; border: none; background: #007bff; color: #fff; cursor: pointer; }
+.nav-btns button.active { background: #0056b3; }
+form { background: #fff; padding: 20px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 0 10px #ccc; }
+label { display: block; margin-top: 10px; }
+input, select, button { width: 100%; padding: 10px; margin-top: 8px; }
+#status, #uploadStatus { text-align: center; margin-top: 15px; font-weight: bold; }
+ul { list-style: none; padding-left: 0; }
+li { background: #fff; margin-bottom: 10px; padding: 10px; border-radius: 6px; box-shadow: 0 0 5px #aaa; display: flex; justify-content: space-between; align-items: center; }
+a.download-link { text-decoration: none; color: blue; }
+.hidden { display: none; }
+#globalMsg { display:none; text-align:center; font-weight:bold; margin-bottom:20px; color:green; } 

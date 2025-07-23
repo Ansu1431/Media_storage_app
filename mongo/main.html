@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Media App: Login, Signup & Upload</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <div id="globalMsg" style="display:none; text-align:center; font-weight:bold; margin-bottom:20px; color:green;"></div>
+  <h2>Media App</h2>
+  <div class="nav-btns">
+    <button id="showLogin" class="active">Login</button>
+    <button id="showSignup">Sign Up</button>
+    <button id="showUpload" class="hidden">Upload</button>
+    <button id="logoutBtn" class="hidden">Logout</button>
+  </div>
+
+  <!-- Login Form -->
+  <form id="loginForm">
+    <label>Username:</label>
+    <input type="text" name="username" required>
+    <label>Password:</label>
+    <input type="password" name="password" required>
+    <button type="submit">Login</button>
+    <p id="status"></p>
+  </form>
+
+  <!-- Signup Form -->
+  <form id="signupForm" class="hidden">
+    <label>Username:</label>
+    <input type="text" name="username" required>
+    <label>Password:</label>
+    <input type="password" name="password" required>
+    <button type="submit">Sign Up</button>
+    <p id="status"></p>
+  </form>
+
+  <!-- Upload Form -->
+  <form id="uploadForm" class="hidden">
+    <label>Select Media Type:</label>
+    <select id="mediaType" name="mediaType">
+      <option value="image">Image</option>
+      <option value="video">Video</option>
+    </select>
+    <label>Select File (Image/Video):</label>
+    <input type="file" name="media" accept="image/*,video/*" required>
+    <button type="submit">Upload</button>
+    <p id="uploadStatus"></p>
+  </form>
+
+  <div id="mediaSection" class="hidden">
+    <h3>Uploaded Media</h3>
+    <button onclick="loadMedia()">🔄 Refresh</button>
+    <ul id="mediaList"></ul>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html> 
